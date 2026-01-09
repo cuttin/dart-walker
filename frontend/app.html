@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>DART WALKER | Forecast</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<nav class="nav">
+  <div class="logo">
+    <a href="index.html">DART WALKER</a>
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="app.html">App</a>
+    <a href="about.html">Methodology</a>
+  </div>
+</nav>
+
+
+  <main class="container app-grid">
+
+    <!-- INPUT PANEL -->
+    <section class="card">
+      <h2>Forecast Inputs</h2>
+
+      <label for="source">Source Node</label>
+      <input
+        id="source"
+        type="text"
+        placeholder="HB_HOUSTON"
+      />
+
+      <label for="forecast_date">Forecast Date</label>
+      <input
+        id="forecast_date"
+        type="date"
+      />
+
+      <button class="btn-primary" onclick="runForecast()">
+        Run DART WALKER
+      </button>
+
+      <div id="loading" class="loading hidden">
+        Walking the DART…
+      </div>
+    </section>
+
+    <!-- RESULTS PANEL -->
+    <section class="card">
+      <h2>Results</h2>
+      <div id="results">
+        <p class="muted">Run a forecast to see results.</p>
+      </div>
+    </section>
+
+  </main>
+
+ <script src="config.js"></script>
+ <script src="app.js"></script>
+</body>
+</html>
